@@ -1,0 +1,5 @@
+node_modules/
+tests/shots/
+
+# Real school details for local demos (see js/school-local.example.js)
+js/school-local.js

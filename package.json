@@ -1,0 +1,12 @@
+{
+  "name": "shs-eservices-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clickable prototype of senior high school eServices: enrollment, document requests and confidential case reporting, on top of a stand-in records system.",
+  "scripts": {
+    "test": "node tests/e2e.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}
